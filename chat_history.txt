@@ -1,0 +1,10 @@
+You: exit
+Bot: Goodbye! Have a nice day at AASTU!
+You: exit
+Bot: Hello! Welcome to AASTU Campus Assistant. How can I help you today?
+You: exit
+Bot: Hello! Welcome to AASTU Campus Assistant. How can I help you today?
+You: exit
+Bot: The official website is https://www.aastu.edu.et
+You: exit
+Bot: The official website is https://www.aastu.edu.et
